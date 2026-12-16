@@ -1,5 +1,6 @@
 # opengl-sphere 
-## (my first ever rendering project long long ago)
+(my first ever rendering project long long ago)
+
 ![alt text](https://github.com/inzhefop/OpenGL-SDL-2D_Sphere/blob/main/sample.png?raw=true) </br>  </br> 
 
 A small project that uses shaders to make a flat circle look like a 3D sphere. The circle is built from polygons generated in the program, and their number is stored in the `count` variable.
